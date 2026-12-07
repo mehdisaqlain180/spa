@@ -1,0 +1,661 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-PFRTFWCV"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+  </script>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>Gravity Games — Juegos HTML5 Gratis e Instantáneos en tu Navegador</title>
+  <meta name="description" content="Juega gratis e al instante en Gravity Games en español. Disfruta juegos HTML5 de acción, carreras 3D, billar, fusión, puzles y estrategia sin descargas.">
+  <meta name="keywords" content="juegos online gratis, juegos de navegador, juegos html5, juegos sin descargar, juegos gratis español, gravity games">
+  <meta name="theme-color" content="#0E1016">
+  <link rel="canonical" href="https://spanish.gravitygamez.fun/">
+  <link rel="manifest" href="/manifest.webmanifest">
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Gravity Games">
+  <meta property="og:url" content="https://spanish.gravitygamez.fun/">
+  <meta property="og:title" content="Gravity Games — Juegos HTML5 Gratis e Instantáneos en tu Navegador">
+  <meta property="og:description" content="Juega gratis al instante en móvil y escritorio sin descargas ni registros.">
+  <meta property="og:image" content="https://spanish.gravitygamez.fun/Images/GravityGamez.png">
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:url" content="https://spanish.gravitygamez.fun/">
+  <meta name="twitter:title" content="Gravity Games — Juegos HTML5 Gratis e Instantáneos en tu Navegador">
+  <meta name="twitter:description" content="Juega gratis al instante en móvil y escritorio sin descargas ni registros.">
+  <meta name="twitter:image" content="https://spanish.gravitygamez.fun/Images/GravityGamez.png">
+
+  <!-- Favicon -->
+  <link rel="icon" href="/favicon.ico" sizes="any">
+  <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png?v=2">
+  <link rel="icon" type="image/png" sizes="192x192" href="/favicon-192x192.png?v=2">
+  <link rel="shortcut icon" href="/favicon.ico?v=2">
+  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png?v=2">
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=JetBrains+Mono:wght@500;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+
+  <!-- Core Stylesheet -->
+  <link rel="stylesheet" href="styles.css">
+
+  <!-- Structured Data / JSON-LD -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebSite",
+        "name": "Gravity Games",
+        "url": "https://spanish.gravitygamez.fun/",
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": "https://spanish.gravitygamez.fun/?q={search_term_string}",
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "Organization",
+        "name": "Gravity Games",
+        "url": "https://spanish.gravitygamez.fun/",
+        "logo": "https://spanish.gravitygamez.fun/logo.png"
+      },
+      {
+        "@type": "CollectionPage",
+        "name": "Catálogo de Gravity Games",
+        "description": "Juegos HTML5 gratis e instantáneos de acción, arcade, 3D, habilidad y estrategia en español.",
+        "url": "https://spanish.gravitygamez.fun/"
+      }
+    ]
+  }
+  </script>
+</head>
+<body class="home-page">
+
+  <!-- 1. TOP NAVIGATION BAR (THREE-ZONE CONTRACT) -->
+  <header class="site-header">
+    <div class="brand-group">
+      <a href="index.html" class="brand-link" title="Inicio de Gravity Games">
+        <img src="logo.png" alt="Gravity Games" class="brand-logo-img">
+      </a>
+    </div>
+
+    <div class="search-container">
+      <div class="search-box">
+        <svg class="search-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <circle cx="11" cy="11" r="8"></circle>
+          <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+        </svg>
+        <input type="search" id="searchInput" class="search-input" placeholder="Buscar entre 26 juegos por título, género o etiqueta..." autocomplete="off" aria-label="Buscar juegos">
+        <span class="search-shortcut" aria-hidden="true">/</span>
+        <svg id="searchClear" class="search-clear" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" role="button" aria-label="Limpiar búsqueda">
+          <line x1="18" y1="6" x2="6" y2="18"></line>
+          <line x1="6" y1="6" x2="18" y2="18"></line>
+        </svg>
+      </div>
+    </div>
+
+    <div class="header-nav-group">
+      <nav class="header-actions" aria-label="Navegación principal">
+        <button class="nav-link active" data-category="all" type="button">Todos</button>
+        <button class="nav-link" data-category="trending" type="button">Tendencias</button>
+        <button class="nav-link" data-category="favorites" type="button">Favoritos</button>
+        <a href="/tags/" class="nav-link">Etiquetas</a>
+        <a href="blog.html" class="nav-link">Guías</a>
+      </nav>
+      <button type="button" class="btn-surprise js-random-game" title="Lanzar un juego aleatorio">
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <polyline points="16 3 21 3 21 8"></polyline>
+          <line x1="4" y1="20" x2="21" y2="3"></line>
+          <polyline points="21 16 21 21 16 21"></polyline>
+          <line x1="15" y1="15" x2="21" y2="21"></line>
+          <line x1="4" y1="4" x2="9" y2="9"></line>
+        </svg>
+        <span>Sorpréndeme</span>
+      </button>
+    </div>
+  </header>
+
+  <!-- 2. MAIN APPLICATION CONTAINER -->
+  <div class="app-container">
+    <main class="main-viewport">
+
+      <!-- Category Filter Strip & Sort Controls -->
+      <div class="discovery-controls-row">
+        <nav class="category-strip" aria-label="Categorías de juegos">
+          <button class="filter-pill active" data-category="all" type="button">Todos</button>
+          <button class="filter-pill" data-category="Action" type="button">Acción</button>
+          <button class="filter-pill" data-category="Arcade" type="button">Arcade</button>
+          <button class="filter-pill" data-category="Puzzle" type="button">Puzle</button>
+          <button class="filter-pill" data-category="Skill" type="button">Habilidad</button>
+          <button class="filter-pill" data-category="Adventure" type="button">Aventura</button>
+          <button class="filter-pill" data-category="trending" type="button">Tendencias</button>
+          <button class="filter-pill" data-category="favorites" type="button">Favoritos</button>
+        </nav>
+
+        <div class="sort-segmented-group" id="sortControlBar" role="group" aria-label="Ordenar juegos">
+          <button type="button" class="sort-btn active" data-sort="featured" aria-pressed="true">Destacados</button>
+          <button type="button" class="sort-btn" data-sort="rating" aria-pressed="false">Mejor Valorados</button>
+          <button type="button" class="sort-btn" data-sort="plays" aria-pressed="false">Más Jugados</button>
+          <button type="button" class="sort-btn" data-sort="alpha" aria-pressed="false">A–Z</button>
+        </div>
+      </div>
+
+      <!-- AdSense Ready: Top Leaderboard (Hidden when disabled) -->
+      <section class="ad-slot-container ad-leaderboard ad-hidden" id="adHomeTopLeaderboard" aria-label="Publicidad"></section>
+
+      <!-- Active Filter / Search Banner -->
+      <div id="filterBanner" class="section-header hidden">
+        <div class="section-title-group">
+          <h2 class="section-title" id="filterTitle">Juegos Filtrados</h2>
+          <span class="section-counter tabular-nums" id="filterCounter">0 juegos</span>
+        </div>
+        <button id="clearFilterBtn" class="filter-pill" type="button">Restablecer Filtros</button>
+      </div>
+
+      <!-- Filtered Results Grid -->
+      <section id="filteredSection" class="hidden" aria-label="Resultados filtrados">
+        <div class="covers-grid" id="filteredGrid"></div>
+      </section>
+
+      <!-- Hero Featured Asymmetric Bento Grid (16:9 cover.jpg) -->
+      <section class="hero-bento-grid" id="heroBentoGrid" aria-label="Juegos destacados"></section>
+
+      <!-- DEFAULT HOMEPAGE CONTENT -->
+      <div id="defaultHomeContent" style="display:flex; flex-direction:column; gap:32px;">
+        <h1 class="sr-only">Gravity Games — Juegos HTML5 Gratis e Instantáneos en tu Navegador</h1>
+
+        <!-- Zero-Login Player Progress Strip -->
+        <section class="player-progress-strip" id="playerProgressStrip" aria-label="Tu progreso local de juego">
+          <div class="progress-metrics-row tabular-nums">
+            <span class="progress-metric">
+              <span>Rango:</span>
+              <span class="progress-metric-value" id="statLevelValue">Nv. 1 · 0 XP</span>
+            </span>
+            <span class="progress-sep" aria-hidden="true">·</span>
+            <span class="progress-metric">
+              <span>Racha:</span>
+              <span class="progress-metric-value" id="statStreakValue">0 días</span>
+            </span>
+            <span class="progress-sep" aria-hidden="true">·</span>
+            <span class="progress-metric">
+              <span>Insignias:</span>
+              <span class="progress-metric-value" id="statBadgesValue">0/12</span>
+            </span>
+            <span class="progress-sep" aria-hidden="true">·</span>
+            <span class="progress-metric">
+              <span>Diario:</span>
+              <span class="progress-metric-value" id="statDailyValue">Pendiente</span>
+            </span>
+          </div>
+          <div class="progress-actions-group">
+            <button type="button" class="btn-sound-toggle" id="btnToggleSound" aria-pressed="true" title="Activar o silenciar efectos de sonido">
+              <svg id="homeSoundIcon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"></polygon>
+                <path d="M15.54 8.46a5 5 0 0 1 0 7.07"></path>
+                <path d="M19.07 4.93a10 10 0 0 1 0 14.14"></path>
+              </svg>
+              <span id="homeSoundLabel">SFX Sí</span>
+            </button>
+            <button type="button" class="btn-stats-trigger" id="btnOpenStats">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <circle cx="12" cy="8" r="6"></circle>
+                <path d="M15.477 12.89 17 22l-5-3-5 3 1.523-9.11"></path>
+              </svg>
+              <span>Mis Estadísticas e Insignias</span>
+            </button>
+          </div>
+        </section>
+
+        <!-- Daily Challenge Spotlight -->
+        <section class="daily-challenge-card" id="dailyChallengeSpotlight" aria-label="Reto diario destacado"></section>
+
+        <!-- Continue Playing Shelf (Rendered when localStorage has played games) -->
+        <section id="recentShelf" class="hidden" aria-label="Seguir jugando">
+          <div class="section-header">
+            <div class="section-title-group">
+              <svg class="section-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <circle cx="12" cy="12" r="10"></circle>
+                <polyline points="12 6 12 12 16 14"></polyline>
+              </svg>
+              <h2 class="section-title">Seguir Jugando</h2>
+              <span class="section-counter tabular-nums" id="recentCounter">0</span>
+            </div>
+          </div>
+          <div class="icons-grid" id="recentGrid"></div>
+        </section>
+
+        <!-- Trending 3:4 Portrait Posters Shelf (896x1200 banner.jpg) -->
+        <section aria-label="Pósters en tendencia">
+          <div class="section-header">
+            <div class="section-title-group">
+              <svg class="section-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"></path>
+              </svg>
+              <h2 class="section-title">Tendencias y Éxitos Destacados</h2>
+              <span class="section-counter tabular-nums" id="trendingCounter">15 juegos</span>
+            </div>
+            <button type="button" class="section-meta-link" data-category="trending">Ver todas las tendencias &rarr;</button>
+          </div>
+          <div class="posters-grid" id="trendingGrid"></div>
+        </section>
+
+        <!-- In-Feed Banner Ad Slot (Hidden when disabled) -->
+        <section class="ad-slot-container ad-in-feed ad-hidden" id="adHomeInFeed" aria-label="Publicidad"></section>
+
+        <!-- Action & Rage Platformers Shelf (16:9 cover.jpg) -->
+        <section aria-label="Juegos de acción y plataformas rage">
+          <div class="section-header">
+            <div class="section-title-group">
+              <svg class="section-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"></polygon>
+              </svg>
+              <h2 class="section-title">Acción y Plataformas Rage</h2>
+            </div>
+            <a href="/games/action" class="section-meta-link">Explorar Acción &rarr;</a>
+          </div>
+          <div class="covers-grid" id="actionGrid"></div>
+        </section>
+
+        <!-- Arcade, 3D & Skill Grid (1:1 icon.jpg) -->
+        <section aria-label="Juegos arcade, 3D y habilidad">
+          <div class="section-header">
+            <div class="section-title-group">
+              <svg class="section-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect x="2" y="6" width="20" height="12" rx="2"></rect>
+                <circle cx="8" cy="12" r="2"></circle>
+                <path d="M15 9v6"></path>
+                <path d="M12 12h6"></path>
+              </svg>
+              <h2 class="section-title">Arcade, 3D y Partida Rápida</h2>
+            </div>
+            <a href="/games/arcade" class="section-meta-link">Explorar Arcade &rarr;</a>
+          </div>
+          <div class="icons-grid" id="arcadeGrid"></div>
+        </section>
+
+        <!-- Puzzle, Logic & Strategy Grid (16:9 cover.jpg) -->
+        <section aria-label="Juegos de puzle y estrategia">
+          <div class="section-header">
+            <div class="section-title-group">
+              <svg class="section-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M19.439 7.85c0-1.571-1.274-2.85-2.846-2.85a2.85 2.85 0 0 0-2.846 2.85v.57a2.85 2.85 0 0 1-2.847 2.85h-.569a2.85 2.85 0 0 0-2.847 2.85c0 1.571 1.274 2.85 2.847 2.85h.57a2.85 2.85 0 0 1 2.846 2.85v.57a2.85 2.85 0 0 0 2.846 2.85 2.85 2.85 0 0 0 2.846-2.85v-.57a2.85 2.85 0 0 1 2.846-2.85h.57a2.85 2.85 0 0 0 2.846-2.85 2.85 2.85 0 0 0-2.846-2.85h-.57a2.85 2.85 0 0 1-2.846-2.85z"></path>
+              </svg>
+              <h2 class="section-title">Puzles, Ajedrez y Estrategia</h2>
+            </div>
+            <a href="/games/puzzle" class="section-meta-link">Explorar Puzles &rarr;</a>
+          </div>
+          <div class="covers-grid" id="puzzleGrid"></div>
+        </section>
+
+        <!-- Explore by Popular Tag (SSR Tag Hubs) -->
+        <section aria-label="Explorar juegos por etiqueta popular">
+          <div class="section-header">
+            <div class="section-title-group">
+              <svg class="section-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M20.59 13.41l-7.17 7.17a2 2 0 0 1-2.83 0L2 12V2h10l8.59 8.59a2 2 0 0 1 0 2.82z"></path>
+                <line x1="7" y1="7" x2="7.01" y2="7"></line>
+              </svg>
+              <h2 class="section-title">Explorar por Etiqueta Popular</h2>
+            </div>
+          </div>
+          <nav class="tag-hub-strip" id="popularTagsStrip" aria-label="Colecciones por etiqueta">
+            <a href="/tags/platformer" class="tag-hub-link"><span>#Plataformas</span></a>
+            <a href="/tags/rage" class="tag-hub-link"><span>#Rage</span></a>
+            <a href="/tags/3d" class="tag-hub-link"><span>#3D y WebGL</span></a>
+            <a href="/tags/physics" class="tag-hub-link"><span>#Física</span></a>
+            <a href="/tags/multiplayer" class="tag-hub-link"><span>#2 Jugadores y Local</span></a>
+            <a href="/tags/one-button" class="tag-hub-link"><span>#Un Solo Botón</span></a>
+            <a href="/tags/strategy" class="tag-hub-link"><span>#Ajedrez y Estrategia</span></a>
+            <a href="/tags/troll" class="tag-hub-link"><span>#Troll y Engañoso</span></a>
+            <a href="/tags/gravity" class="tag-hub-link"><span>#Gravedad y Runner</span></a>
+            <a href="/tags/casual" class="tag-hub-link"><span>#Casual y Sandbox</span></a>
+          </nav>
+        </section>
+
+        <!-- Featured Guides & Walkthroughs -->
+        <section aria-label="Guías de juego y comparativas">
+          <div class="section-header">
+            <div class="section-title-group">
+              <svg class="section-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"></path>
+                <path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"></path>
+              </svg>
+              <h2 class="section-title">Guías Destacadas y Trucos</h2>
+            </div>
+            <a href="blog.html" class="section-meta-link">Ver las 40 guías &rarr;</a>
+          </div>
+          <div class="guides-home-grid" id="homeGuidesGrid"></div>
+        </section>
+
+        <!-- Homepage Editorial SEO Overview, Genre Breakdown, FAQ & Social Sharing -->
+        <section class="home-seo-card" aria-label="Sobre Gravity Games y compartir en redes">
+          <div class="home-seo-prose">
+            <h2 class="home-seo-heading">Juegos HTML5 Gratis e Instantáneos Sin Descargas</h2>
+            <p>
+              <strong>Gravity Games (spanish.gravitygamez.fun)</strong> está diseñado para jugadores que buscan partidas rápidas y fluidas en el navegador sin instalaciones pesadas, registros obligatorios ni distracciones. Cada título de nuestro catálogo seleccionado funciona de forma nativa en HTML5 Canvas o WebGL dentro de Chrome, Safari, Edge y Firefox, ofreciendo un rendimiento estable en teléfonos, tabletas, Chromebooks y ordenadores de escritorio.
+            </p>
+            <p>
+              Tanto si tienes cinco minutos para un sprint arcade intenso como si prefieres una partida estratégica tranquila, Gravity Games organiza cada título en estanterías por género y etiquetas de juego. ¿Prefieres explorar nuestra plataforma en otros idiomas? Lee nuestra <a href="article.html?id=jugar-en-ingles-y-arabe-gravity-games">guía de idiomas</a> o visita <a href="https://gravitygamez.fun/" target="_blank" rel="noopener">gravitygamez.fun</a> (inglés) y <a href="https://arabic.gravitygamez.fun/" target="_blank" rel="noopener">arabic.gravitygamez.fun</a> (árabe).
+            </p>
+          </div>
+
+          <div class="home-seo-grid">
+            <div class="home-seo-block">
+              <h3>Acción, Plataformas Rage y Precisión</h3>
+              <p>
+                Los amantes del movimiento exigente y las salas de ensayo y error pueden entrar directo a <a href="/games/action">Juegos de Acción</a> y <a href="/games/skill">Retos de Habilidad</a>. Favoritos como <em>Don't Trust The Floor</em>, <em>One Button Hell</em>, <em>The Fake Exit</em> y <em>Trust Issues</em> combinan reinicios instantáneos con giros inesperados, mientras que corredores rítmicos como <em>Neon Wave Legends</em> y <em>Prism Rush</em> ponen a prueba tus reflejos.
+              </p>
+            </div>
+
+            <div class="home-seo-block">
+              <h3>Runners 3D WebGL, Física y Mundos Sandbox</h3>
+              <p>
+                Explora mundos acelerados por hardware dentro de nuestra <a href="/games/arcade">Sección Arcade</a> y la etiqueta <a href="/tags/3d">#3D y WebGL</a> sin descargar gigabytes de archivos. Pilota pistas cambiantes en <em>Threshold Shift</em> y <em>Vector Flip</em>, balancéate por cañones en <em>Swingline</em>, domina arenas tácticas en <em>Stickman Bullet Warriors</em> o mina y construye en <em>TerraVox 3D Sandbox</em> y <em>TerraShift.io</em>.
+              </p>
+            </div>
+
+            <div class="home-seo-block">
+              <h3>Ajedrez, Carrom, Ludo, Billar y Puzles de Lógica</h3>
+              <p>
+                ¿Buscas estrategia por turnos o puzles relajantes? Visita nuestra <a href="/games/puzzle">Sección de Puzles y Estrategia</a> con clásicos de mesa como <em>Obsidian Chess</em>, <em>Connect Four</em>, <em>Carrom Club</em>, <em>Ludo</em> y <em>Neon Grid Tic-Tac-Toe</em>. Junto a duelos para dos jugadores, puedes encadenar combos en <em>2048 Neon Arcade</em>, <em>Fruit Merger</em> y <em>Water Color Sort</em>.
+              </p>
+            </div>
+
+            <div class="home-seo-block">
+              <h3>XP Sin Registro, Rachas, Insignias y Guardado Portátil</h3>
+              <p>
+                Cada partida registra automáticamente tu nivel de XP, racha diaria, insignias desbloqueables, lista de favoritos y valoraciones personales de 1 a 5 estrellas directamente en tu navegador, sin correo ni contraseña. ¿Quieres llevar tu progreso del móvil al portátil? Abre <strong>Mis Estadísticas e Insignias</strong> cuando quieras para copiar o restaurar tu Código de Sincronización Portátil en segundos.
+              </p>
+            </div>
+          </div>
+
+          <div class="home-seo-faq">
+            <h3 class="home-seo-heading">Preguntas Frecuentes sobre Gravity Games</h3>
+            <div class="genre-faq-list">
+              <div class="genre-faq-item">
+                <h4 class="genre-faq-q">¿Todos los juegos de Gravity Games son gratis y sin descargas?</h4>
+                <p class="genre-faq-a">
+                  Sí. Cada juego en spanish.gravitygamez.fun carga directamente en tu navegador web sin instaladores, plugins ni suscripciones de pago. Elige cualquier título, pulsa Jugar y disfruta en pantalla completa o modo cine en cuestión de segundos.
+                </p>
+              </div>
+
+              <div class="genre-faq-item">
+                <h4 class="genre-faq-q">¿Puedo jugar desde móviles, tabletas y Chromebooks?</h4>
+                <p class="genre-faq-a">
+                  Cada página y escenario está optimizado tanto para ratón y teclado como para pantallas táctiles móviles. Los controles táctiles se priorizan automáticamente en teléfonos y tabletas, mientras que en escritorio dispones de atajos de teclado, vista previa rápida y modo cine.
+                </p>
+              </div>
+
+              <div class="genre-faq-item">
+                <h4 class="genre-faq-q">¿Cómo funcionan los niveles XP, rachas y códigos de sincronización sin cuenta?</h4>
+                <p class="genre-faq-a">
+                  Gravity Games utiliza un motor arcade local guardado de forma segura en tu navegador. Al probar géneros nuevos, completar Retos Diarios, valorar juegos y mantener rachas, desbloqueas 12 insignias y subes de rango automáticamente. Puedes generar un código portátil desde Mis Estadísticas para cambiar de dispositivo.
+                </p>
+              </div>
+
+              <div class="genre-faq-item">
+                <h4 class="genre-faq-q">¿La música de fondo del sitio interfiere con el sonido de los juegos?</h4>
+                <p class="genre-faq-a">
+                  Nunca. Mientras navegas por la portada, etiquetas o guías, suena una música ambiental suave a bajo volumen si está activada, y se pausa automáticamente al abrir cualquier juego para que su banda sonora y efectos propios se escuchen con total claridad.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div class="home-share-strip">
+            <div class="home-share-label">
+              <strong>Compartir Gravity Games</strong>
+              <span>Invita a tus amigos a superar tus récords y retos diarios</span>
+            </div>
+            <div class="social-share-links" role="group" aria-label="Compartir Gravity Games en redes sociales">
+              <a href="https://twitter.com/intent/tweet?url=https%3A%2F%2Fspanish.gravitygamez.fun%2F&amp;text=%C2%A1Juega%20juegos%20HTML5%20gratis%20e%20instant%C3%A1neos%20en%20Gravity%20Games%20en%20espa%C3%B1ol!" target="_blank" rel="noopener noreferrer" class="social-share-btn" aria-label="Compartir en X (Twitter)">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+                <span>X / Twitter</span>
+              </a>
+              <a href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fspanish.gravitygamez.fun%2F" target="_blank" rel="noopener noreferrer" class="social-share-btn" aria-label="Compartir en Facebook">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M22 12c0-5.523-4.477-10-10-10S2 6.477 2 12c0 4.991 3.657 9.128 8.438 9.878v-6.987h-2.54V12h2.54V9.797c0-2.506 1.492-3.89 3.777-3.89 1.094 0 2.238.195 2.238.195v2.46h-1.26c-1.243 0-1.63.771-1.63 1.562V12h2.773l-.443 2.89h-2.33v6.988C18.343 21.128 22 16.991 22 12z"/></svg>
+                <span>Facebook</span>
+              </a>
+              <a href="https://wa.me/?text=Juega%20gratis%20en%20el%20navegador%20en%20Gravity%20Games%3A%20https%3A%2F%2Fspanish.gravitygamez.fun%2F" target="_blank" rel="noopener noreferrer" class="social-share-btn" aria-label="Compartir en WhatsApp">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+                <span>WhatsApp</span>
+              </a>
+              <a href="https://www.reddit.com/submit?url=https%3A%2F%2Fspanish.gravitygamez.fun%2F&amp;title=Gravity%20Games%20%E2%80%94%20Juegos%20HTML5%20Gratis%20en%20Navegador" target="_blank" rel="noopener noreferrer" class="social-share-btn" aria-label="Compartir en Reddit">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm5.8 11.33c.02.14.03.29.03.44 0 2.24-2.61 4.06-5.83 4.06s-5.83-1.82-5.83-4.06c0-.15.01-.3.03-.44a1.36 1.36 0 0 1-.57-1.1c0-.76.62-1.38 1.38-1.38.37 0 .71.15.96.4.96-.67 2.26-1.1 3.7-1.15l.7-3.28a.35.35 0 0 1 .42-.27l2.31.49a.96.96 0 1 1-.15.72l-1.99-.42-.62 2.91c1.41.06 2.68.49 3.62 1.15.25-.25.59-.4.96-.4.76 0 1.38.62 1.38 1.38 0 .45-.22.85-.57 1.1zm-7.82-.98a.98.98 0 1 0 0 1.96.98.98 0 0 0 0-1.96zm4.04 0a.98.98 0 1 0 0 1.96.98.98 0 0 0 0-1.96zm-3.92 3.16c.54.54 1.46.79 1.9.79s1.36-.25 1.9-.79a.35.35 0 0 0-.49-.49c-.38.38-1.08.58-1.41.58s-1.03-.2-1.41-.58a.35.35 0 0 0-.49.49z"/></svg>
+                <span>Reddit</span>
+              </a>
+              <a href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fspanish.gravitygamez.fun%2F" target="_blank" rel="noopener noreferrer" class="social-share-btn" aria-label="Compartir en LinkedIn">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"/></svg>
+                <span>LinkedIn</span>
+              </a>
+              <button type="button" id="btnHomeCopyShare" class="social-share-btn social-share-copy" aria-label="Copiar enlace de Gravity Games">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path></svg>
+                <span>Copiar enlace</span>
+              </button>
+            </div>
+          </div>
+        </section>
+
+      </div>
+    </main>
+  </div>
+
+  <!-- Player Stats Modal / Mobile Bottom Sheet -->
+  <div class="stats-sheet-backdrop hidden" id="statsModalBackdrop" role="dialog" aria-modal="true" aria-labelledby="statsSheetTitle">
+    <div class="stats-sheet" id="statsSheet">
+      <div class="stats-sheet-handle" aria-hidden="true"></div>
+      <div class="stats-sheet-header">
+        <div>
+          <h2 class="stats-sheet-title" id="statsSheetTitle">Mis Estadísticas Arcade</h2>
+          <p style="font-size: 0.78rem; color: var(--text-secondary);">Guardado localmente en tu navegador · Sin registro</p>
+        </div>
+        <button type="button" class="stats-close-btn" id="btnCloseStats" aria-label="Cerrar estadísticas">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <line x1="18" y1="6" x2="6" y2="18"></line>
+            <line x1="6" y1="6" x2="18" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+
+      <div class="stats-xp-banner" id="statsXpBanner"></div>
+
+      <div class="stats-kpi-grid tabular-nums" id="statsModalKpis"></div>
+
+      <div>
+        <h3 class="stats-section-heading" id="statsBadgesHeading">Logros e Insignias</h3>
+        <div class="badges-grid" id="statsBadgesGrid"></div>
+      </div>
+
+      <div>
+        <h3 class="stats-section-heading">Actividad de los Últimos 7 Días</h3>
+        <div class="stats-week-strip tabular-nums" id="statsWeekStrip"></div>
+      </div>
+
+      <div>
+        <h3 class="stats-section-heading">Exploración por Género</h3>
+        <div class="stats-genre-list tabular-nums" id="statsGenreList"></div>
+      </div>
+
+      <div>
+        <h3 class="stats-section-heading">Tus Juegos Valorados</h3>
+        <div class="stats-rated-list" id="statsRatedList"></div>
+      </div>
+
+      <section class="sync-panel" aria-label="Sincronización portátil entre dispositivos">
+        <div class="sync-panel-header">
+          <h3 class="stats-section-heading" style="margin-bottom:0;">Sincronización Portátil de Progreso</h3>
+          <span class="sync-panel-badge">Sin Cuenta</span>
+        </div>
+        <p class="sync-panel-desc">Copia tu código de progreso cifrado para transferir XP, rachas, insignias, favoritos y valoraciones a otro navegador o dispositivo.</p>
+        <div class="sync-actions-row">
+          <button type="button" class="sync-btn-primary" id="btnExportSyncCode">Copiar Código Sync</button>
+        </div>
+        <div id="syncCodeDisplayWrap" class="sync-code-wrap hidden">
+          <input type="text" id="syncCodeOutput" class="sync-code-input" readonly aria-label="Código portátil generado">
+        </div>
+        <div class="sync-import-row">
+          <input type="text" id="syncCodeInput" class="sync-code-input" placeholder="Pega aquí un código GGSYNC1 para fusionar..." aria-label="Pegar código de sincronización">
+          <button type="button" class="sync-btn-secondary" id="btnImportSyncCode">Fusionar Código</button>
+        </div>
+      </section>
+    </div>
+  </div>
+
+  <!-- Quick-Peek Game Preview Modal / Mobile Bottom Sheet -->
+  <div class="stats-sheet-backdrop hidden" id="quickPeekBackdrop" role="dialog" aria-modal="true" aria-labelledby="quickPeekTitle">
+    <div class="stats-sheet quick-peek-sheet" id="quickPeekSheet">
+      <div class="stats-sheet-handle" aria-hidden="true"></div>
+      <div class="quick-peek-media" id="quickPeekMedia" data-preview-profile="arcade-neon">
+        <img id="quickPeekCover" src="" alt="" class="quick-peek-cover">
+        <button type="button" class="quick-peek-close-btn" id="btnCloseQuickPeek" aria-label="Cerrar vista previa">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <line x1="18" y1="6" x2="6" y2="18"></line>
+            <line x1="6" y1="6" x2="18" y2="18"></line>
+          </svg>
+        </button>
+        <div class="quick-peek-media-overlay">
+          <span class="quick-peek-kicker tabular-nums" id="quickPeekKicker">Acción · ★ 4.9</span>
+          <h2 class="quick-peek-title" id="quickPeekTitle">Título del Juego</h2>
+        </div>
+      </div>
+
+      <p class="quick-peek-tagline" id="quickPeekTagline"></p>
+
+      <div class="quick-peek-controls-wrap">
+        <h3 class="stats-section-heading" style="margin-bottom:6px;">Controles</h3>
+        <div class="quick-peek-controls" id="quickPeekControls"></div>
+      </div>
+
+      <div class="quick-peek-tags game-tags-line" id="quickPeekTags"></div>
+
+      <div class="quick-peek-footer">
+        <button type="button" class="quick-peek-fav-btn" id="quickPeekFavBtn" aria-pressed="false">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
+            <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path>
+          </svg>
+          <span id="quickPeekFavLabel">Guardar</span>
+        </button>
+        <a href="#" class="quick-peek-guide-btn hidden" id="quickPeekGuideLink">Guía de Estrategia</a>
+        <a href="#" class="quick-peek-play-btn" id="quickPeekPlayLink">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="5 3 19 12 5 21 5 3"></polygon></svg>
+          <span>Jugar Ahora</span>
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- 3. GLOBAL FOOTER -->
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div class="footer-brand-col">
+        <a href="index.html">
+          <img src="logo.png" alt="Gravity Games" class="footer-logo-img">
+        </a>
+        <p class="footer-desc">
+          Gravity Games (spanish.gravitygamez.fun) ofrece juegos HTML5 gratuitos e instantáneos para móvil y escritorio, sin descargas ni registros.
+        </p>
+      </div>
+
+      <div>
+        <h3 class="footer-col-title">Géneros de Juegos</h3>
+        <ul class="footer-nav-list">
+          <li><a href="/games/action" class="footer-nav-link">Juegos de Acción y Rage</a></li>
+          <li><a href="/games/arcade" class="footer-nav-link">Arcade y Sandbox 3D</a></li>
+          <li><a href="/games/puzzle" class="footer-nav-link">Puzles y Ajedrez</a></li>
+          <li><a href="/games/skill" class="footer-nav-link">Habilidad y Un Botón</a></li>
+          <li><a href="/games/adventure" class="footer-nav-link">Aventura y Simulación</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h3 class="footer-col-title">Guías e Información</h3>
+        <ul class="footer-nav-list">
+          <li><a href="blog.html" class="footer-nav-link">Blog y Guías de Juego</a></li>
+          <li><a href="games-online-free" class="footer-nav-link">Juegos Online Gratis 2026</a></li>
+          <li><a href="online-games-for-free" class="footer-nav-link">Juegos Gratis en Línea</a></li>
+          <li><a href="free-browser-games-like-minecraft" class="footer-nav-link">Juegos Tipo Minecraft</a></li>
+          <li><a href="about.html" class="footer-nav-link">Sobre Gravity Games</a></li>
+          <li><a href="contact.html" class="footer-nav-link">Contacto</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h3 class="footer-col-title">Legal y Privacidad</h3>
+        <ul class="footer-nav-list">
+          <li><a href="privacy.html" class="footer-nav-link">Política de Privacidad</a></li>
+          <li><a href="terms.html" class="footer-nav-link">Términos de Servicio</a></li>
+          <li><a href="privacy.html#cookies" class="footer-nav-link">Preferencias de Cookies</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer-tags-bar" aria-label="Etiquetas populares de juegos">
+      <span class="footer-tags-label">Etiquetas populares:</span>
+      <div class="footer-tags-links">
+        <a href="/tags/platformer" class="footer-tag-link">#Plataformas</a>
+        <a href="/tags/rage" class="footer-tag-link">#Rage</a>
+        <a href="/tags/3d" class="footer-tag-link">#3D y WebGL</a>
+        <a href="/tags/physics" class="footer-tag-link">#Física</a>
+        <a href="/tags/multiplayer" class="footer-tag-link">#Multijugador</a>
+        <a href="/tags/one-button" class="footer-tag-link">#Un Solo Botón</a>
+        <a href="/tags/strategy" class="footer-tag-link">#Estrategia y Mesa</a>
+        <a href="/tags/troll" class="footer-tag-link">#Troll y Engañoso</a>
+        <a href="/tags/gravity" class="footer-tag-link">#Gravedad y Runner</a>
+        <a href="/tags/casual" class="footer-tag-link">#Casual y Creativo</a>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <span>&copy; 2026 Gravity Games (spanish.gravitygamez.fun). Todos los derechos reservados.</span>
+    </div>
+  </footer>
+
+  <!-- Mobile Thumb-Zone Bottom Navigation -->
+  <nav class="mobile-bottom-nav" aria-label="Navegación rápida móvil">
+    <button type="button" class="mobile-tab-item active" data-category="all">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <rect x="2" y="6" width="20" height="12" rx="2"></rect>
+        <circle cx="8" cy="12" r="2"></circle>
+        <path d="M15 9v6"></path>
+        <path d="M12 12h6"></path>
+      </svg>
+      <span>Juegos</span>
+    </button>
+    <button type="button" class="mobile-tab-item" data-category="trending">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"></polygon>
+      </svg>
+      <span>Tendencias</span>
+    </button>
+    <button type="button" class="mobile-tab-item" data-category="favorites">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path>
+      </svg>
+      <span>Guardados</span>
+    </button>
+    <a href="blog.html" class="mobile-tab-item">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"></path>
+        <path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"></path>
+      </svg>
+      <span>Guías</span>
+    </a>
+  </nav>
+
+  <!-- Scripts -->
+  <script src="games-data.js"></script>
+  <script src="blog-data.js"></script>
+  <script src="ads-config.js"></script>
+  <script src="app-core.js"></script>
+  <script src="previews.js"></script>
+  <script src="home.js"></script>
+</body>
+</html>

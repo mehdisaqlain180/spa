@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://spanish.gravitygamez.fun/sitemap.xml

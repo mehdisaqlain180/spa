@@ -1,0 +1,399 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-PFRTFWCV"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+  </script>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>Jugar — Gravity Games</title>
+  <meta name="description" content="Juega gratis al instante a juegos HTML5 en el navegador en Gravity Games con modo pantalla completa, controles móviles y sin descargas.">
+  <meta name="theme-color" content="#0E1016">
+  <link rel="canonical" href="https://spanish.gravitygamez.fun/play">
+  <link rel="manifest" href="/manifest.webmanifest">
+
+  <!-- Open Graph & Twitter -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Gravity Games">
+  <meta property="og:url" content="https://spanish.gravitygamez.fun/play">
+  <meta property="og:title" content="Juega Gratis en Línea — Gravity Games">
+  <meta property="og:description" content="Juegos HTML5 instantáneos en el navegador sin descargas para móvil y escritorio.">
+  <meta property="og:image" content="https://spanish.gravitygamez.fun/Images/GravityGamez.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Juega Gratis en Línea — Gravity Games">
+  <meta name="twitter:description" content="Juegos HTML5 instantáneos en el navegador sin descargas para móvil y escritorio.">
+  <meta name="twitter:image" content="https://spanish.gravitygamez.fun/Images/GravityGamez.png">
+
+  <link rel="icon" href="/favicon.ico" sizes="any">
+  <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png?v=2">
+  <link rel="icon" type="image/png" sizes="192x192" href="/favicon-192x192.png?v=2">
+  <link rel="shortcut icon" href="/favicon.ico?v=2">
+  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png?v=2">
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=JetBrains+Mono:wght@500;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+
+  <!-- Core Stylesheet -->
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body class="player-page">
+
+  <!-- 1. TOP NAVIGATION BAR -->
+  <header class="site-header">
+    <div class="brand-group">
+      <a href="index.html" class="brand-link" title="Inicio de Gravity Games">
+        <img src="logo.png" alt="Gravity Games" class="brand-logo-img">
+      </a>
+    </div>
+
+    <div class="search-container">
+      <div class="search-box">
+        <svg class="search-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true">
+          <circle cx="11" cy="11" r="8"></circle>
+          <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+        </svg>
+        <input type="search" id="searchInput" class="search-input" placeholder="Buscar otros juegos..." autocomplete="off" aria-label="Buscar juegos">
+        <span class="search-shortcut" aria-hidden="true">/</span>
+      </div>
+    </div>
+
+    <div class="header-nav-group">
+      <nav class="header-actions" aria-label="Navegación principal">
+        <a href="index.html" class="nav-link">Todos</a>
+        <a href="index.html?cat=trending" class="nav-link">Tendencias</a>
+        <a href="index.html?cat=favorites" class="nav-link">Favoritos</a>
+        <a href="/tags/" class="nav-link">Etiquetas</a>
+        <a href="blog.html" class="nav-link">Guías</a>
+      </nav>
+      <button type="button" class="btn-surprise js-random-game" title="Jugar a un título aleatorio">
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <polyline points="16 3 21 3 21 8"></polyline>
+          <line x1="4" y1="20" x2="21" y2="3"></line>
+          <polyline points="21 16 21 21 16 21"></polyline>
+          <line x1="15" y1="15" x2="21" y2="21"></line>
+          <line x1="4" y1="4" x2="9" y2="9"></line>
+        </svg>
+        <span>Sorpréndeme</span>
+      </button>
+    </div>
+  </header>
+
+  <!-- 2. MAIN APPLICATION CONTAINER -->
+  <div class="app-container">
+    <main class="main-viewport">
+      <div class="player-page-layout">
+
+        <!-- LEFT COLUMN -->
+        <aside class="player-column player-left-col" aria-label="Juegos recomendados">
+          <div class="ad-slot-container ad-skyscraper ad-hidden" id="adPlayerLeftSkyscraper" aria-label="Publicidad"></div>
+          <div>
+            <div class="section-header" style="margin-bottom: 10px;">
+              <h2 style="font-size: 0.92rem; font-weight: 700; color: #FFFFFF;">Recomendados</h2>
+            </div>
+            <div class="sidebar-game-list" id="playerLeftList"></div>
+          </div>
+        </aside>
+
+        <!-- CENTER COLUMN: Main Stage -->
+        <div class="player-main-stage">
+
+          <!-- Game Viewport Container -->
+          <div class="game-stage-container" id="gameStageContainer">
+            <div class="game-splash-overlay" id="gameSplashOverlay">
+              <div class="splash-launch-card">
+                <img id="splashGameIcon" src="favicon.png" alt="Cargando juego" class="player-thumb-icon" style="width:64px; height:64px; border-radius:14px;">
+                <p class="splash-game-title" id="splashGameTitle">Cargando juego...</p>
+                <div class="splash-controls-pills" id="splashControlHint"></div>
+                <div class="splash-progress-track">
+                  <div class="splash-progress-bar" id="splashProgressBar"></div>
+                </div>
+                <button type="button" class="splash-skip-btn" id="btnSkipSplash">Iniciar de inmediato</button>
+                <span class="splash-tip">spanish.gravitygamez.fun · Juego instantáneo en navegador</span>
+              </div>
+            </div>
+
+            <button type="button" class="stage-exit-fs-btn" id="btnExitFullscreen" aria-label="Salir de pantalla completa">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M8 3v3a2 2 0 0 1-2 2H3m18 0h-3a2 2 0 0 1-2-2V3m0 18v-3a2 2 0 0 1 2-2h3M3 16h3a2 2 0 0 1 2 2v3"></path>
+              </svg>
+              <span>Salir</span>
+            </button>
+
+            <iframe id="gameIframe" class="game-iframe" title="Ventana interactiva del juego" allow="fullscreen; autoplay; gamepad" allowfullscreen></iframe>
+          </div>
+
+          <!-- Player Control Bar -->
+          <div class="player-control-bar">
+            <div class="control-left-meta">
+              <img id="gameThumbIcon" src="favicon.png" alt="Icono del juego" class="player-thumb-icon" referrerpolicy="no-referrer">
+              <div class="player-info-text">
+                <h1 class="player-game-title" id="gameDisplayTitle">Título del juego</h1>
+                <span class="player-game-tagline" id="gameDisplayTagline">Subtítulo del juego</span>
+              </div>
+            </div>
+
+            <div class="control-actions-group">
+              <button id="btnFullscreen" class="control-btn btn-action-primary" type="button" title="Alternar pantalla completa">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M8 3H5a2 2 0 0 0-2 2v3m18 0V5a2 2 0 0 0-2-2h-3m0 18h3a2 2 0 0 0 2-2v-3M3 16v3a2 2 0 0 0 2 2h3"></path>
+                </svg>
+                <span id="fullscreenLabel">Pantalla completa</span>
+              </button>
+
+              <button id="btnTheater" class="control-btn" type="button" title="Ampliar visor / Modo Teatro">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <rect x="2" y="4" width="20" height="16" rx="2"></rect>
+                  <line x1="10" y1="4" x2="10" y2="20"></line>
+                </svg>
+                <span id="theaterLabel">Teatro</span>
+              </button>
+
+              <button id="btnRestart" class="control-btn" type="button" title="Reiniciar juego">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M23 4v6h-6"></path>
+                  <path d="M20.49 15a9 9 0 1 1-2.12-9.36L23 10"></path>
+                </svg>
+                <span>Reiniciar</span>
+              </button>
+
+              <button id="btnFavorite" class="control-btn" type="button" title="Guardar en favoritos">
+                <svg id="favIconSvg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                  <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path>
+                </svg>
+                <span id="favLabel">Favorito</span>
+              </button>
+
+              <button id="btnShare" class="control-btn" type="button" title="Compartir enlace del juego">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <circle cx="18" cy="5" r="3"></circle>
+                  <circle cx="6" cy="12" r="3"></circle>
+                  <circle cx="18" cy="19" r="3"></circle>
+                  <line x1="8.59" y1="13.51" x2="15.42" y2="17.49"></line>
+                  <line x1="15.41" y1="6.51" x2="8.59" y2="10.49"></line>
+                </svg>
+                <span>Compartir</span>
+              </button>
+
+              <button id="btnStageSound" class="control-btn" type="button" aria-pressed="true" title="Activar o desactivar sonidos de interfaz">
+                <svg id="stageSoundIcon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"></polygon>
+                  <path d="M15.54 8.46a5 5 0 0 1 0 7.07"></path>
+                </svg>
+                <span id="stageSoundLabel">Sonido Sí</span>
+              </button>
+            </div>
+          </div>
+
+          <!-- Non-Blocking Mobile Portrait Tip (Below controls so game starts at top) -->
+          <div class="mobile-rotate-hint" id="mobileRotateHint" role="note">
+            <span class="mobile-rotate-text">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect x="4" y="2" width="16" height="20" rx="2" ry="2"></rect>
+                <line x1="12" y1="18" x2="12.01" y2="18"></line>
+              </svg>
+              <span>Consejo: Gira el móvil o toca Pantalla completa para ver los controles más amplios.</span>
+            </span>
+            <button type="button" class="mobile-rotate-dismiss" id="btnDismissRotate" aria-label="Cerrar aviso de rotación">Entendido</button>
+          </div>
+
+          <!-- Mobile Quick-Switch Strip -->
+          <section class="mobile-quick-switch" aria-label="Siguientes juegos recomendados">
+            <h2 class="mobile-quick-label">Recomendados</h2>
+            <div class="mobile-quick-rail" id="mobileQuickRail"></div>
+          </section>
+
+          <!-- Bottom Banner Ad Slot (Hidden when disabled) -->
+          <div class="ad-slot-container ad-in-feed ad-hidden" id="adPlayerBottomBanner" aria-label="Publicidad"></div>
+
+          <!-- Game Details, Controls & Strategy Guide Link -->
+          <article class="game-details-card">
+            <div class="game-details-top-meta">
+              <div class="game-meta-line" id="gameMetaLine"></div>
+              <a href="blog.html" id="gameGuideLink" class="game-guide-cta hidden">Leer guía de estrategia &rarr;</a>
+            </div>
+
+            <div class="rating-widget" id="playerRatingWidget" aria-label="Valora este juego">
+              <div class="rating-label-group">
+                <span class="rating-label-title">Tu valoración personal</span>
+                <span class="rating-status-text tabular-nums hidden" id="ratingStatusText"></span>
+              </div>
+              <div class="rating-controls">
+                <button type="button" class="rating-star-btn" data-rating="1" aria-label="Valorar 1 de 5 estrellas" aria-pressed="false">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+                </button>
+                <button type="button" class="rating-star-btn" data-rating="2" aria-label="Valorar 2 de 5 estrellas" aria-pressed="false">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+                </button>
+                <button type="button" class="rating-star-btn" data-rating="3" aria-label="Valorar 3 de 5 estrellas" aria-pressed="false">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+                </button>
+                <button type="button" class="rating-star-btn" data-rating="4" aria-label="Valorar 4 de 5 estrellas" aria-pressed="false">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+                </button>
+                <button type="button" class="rating-star-btn" data-rating="5" aria-label="Valorar 5 de 5 estrellas" aria-pressed="false">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+                </button>
+                <button type="button" class="rating-clear-btn hidden" id="btnClearRating">Quitar</button>
+              </div>
+            </div>
+
+            <div>
+              <h2 class="game-description-heading">Acerca de este juego</h2>
+              <div class="game-description-wrap is-collapsed" id="gameDescriptionWrap">
+                <p class="game-description-body" id="gameDescriptionText">Descripción del juego...</p>
+                <button type="button" class="btn-read-more" id="btnReadMoreDesc" aria-expanded="false" aria-controls="gameDescriptionText">
+                  <span id="readMoreLabel">Leer más</span>
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <polyline points="6 9 12 15 18 9"></polyline>
+                  </svg>
+                </button>
+              </div>
+            </div>
+
+            <div>
+              <h2 class="game-description-heading">Cómo jugar y Controles</h2>
+              <div class="controls-guide-grid" id="gameControlsGrid"></div>
+            </div>
+
+            <div class="game-tags-line" id="gameTagsContainer"></div>
+          </article>
+
+          <!-- Related Games Grid (16:9 cover.jpg) -->
+          <section style="margin-top: 8px;" aria-label="Juegos similares y relacionados">
+            <div class="section-header">
+              <div class="section-title-group">
+                <svg class="section-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true">
+                  <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon>
+                </svg>
+                <h2 class="section-title">Juegos similares y relacionados</h2>
+              </div>
+            </div>
+            <div class="covers-grid" id="playerRelatedGrid"></div>
+          </section>
+
+        </div>
+
+        <!-- RIGHT COLUMN -->
+        <aside class="player-column player-right-col" aria-label="Más juegos">
+          <div class="ad-slot-container ad-rectangle ad-hidden" id="adPlayerRightRectangle" aria-label="Publicidad"></div>
+          <div>
+            <div class="section-header" style="margin-bottom: 10px;">
+              <h2 style="font-size: 0.92rem; font-weight: 700; color: #FFFFFF;">Más juegos</h2>
+            </div>
+            <div class="sidebar-game-list" id="playerRightList"></div>
+          </div>
+        </aside>
+
+      </div>
+    </main>
+  </div>
+
+  <!-- 3. GLOBAL FOOTER -->
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div class="footer-brand-col">
+        <a href="index.html">
+          <img src="logo.png" alt="Gravity Games" class="footer-logo-img">
+        </a>
+        <p class="footer-desc">
+          Gravity Games en español (spanish.gravitygamez.fun) ofrece juegos HTML5 rápidos y fluidos directamente en tu navegador.
+        </p>
+      </div>
+
+      <div>
+        <h3 class="footer-col-title">Navegación</h3>
+        <ul class="footer-nav-list">
+          <li><a href="index.html" class="footer-nav-link">Inicio</a></li>
+          <li><a href="blog.html" class="footer-nav-link">Guías y Blog</a></li>
+          <li><a href="about.html" class="footer-nav-link">Sobre nosotros</a></li>
+          <li><a href="contact.html" class="footer-nav-link">Contacto</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h3 class="footer-col-title">Legal y Privacidad</h3>
+        <ul class="footer-nav-list">
+          <li><a href="privacy.html" class="footer-nav-link">Política de privacidad</a></li>
+          <li><a href="terms.html" class="footer-nav-link">Términos de servicio</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h3 class="footer-col-title">Géneros de juegos</h3>
+        <ul class="footer-nav-list">
+          <li><a href="/games/action" class="footer-nav-link">Juegos de Acción y Rage</a></li>
+          <li><a href="/games/arcade" class="footer-nav-link">Arcade y Sandbox 3D</a></li>
+          <li><a href="/games/puzzle" class="footer-nav-link">Puzles y Ajedrez</a></li>
+          <li><a href="/games/skill" class="footer-nav-link">Habilidad y Un Botón</a></li>
+          <li><a href="/games/adventure" class="footer-nav-link">Aventura y Simulación</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer-tags-bar" aria-label="Etiquetas populares">
+      <span class="footer-tags-label">Etiquetas populares:</span>
+      <div class="footer-tags-links">
+        <a href="/tags/platformer" class="footer-tag-link">#Plataformas</a>
+        <a href="/tags/rage" class="footer-tag-link">#Rage</a>
+        <a href="/tags/3d" class="footer-tag-link">#3D y WebGL</a>
+        <a href="/tags/physics" class="footer-tag-link">#Física</a>
+        <a href="/tags/multiplayer" class="footer-tag-link">#Multijugador</a>
+        <a href="/tags/one-button" class="footer-tag-link">#Un Botón</a>
+        <a href="/tags/strategy" class="footer-tag-link">#Estrategia y Tablero</a>
+        <a href="/tags/troll" class="footer-tag-link">#Troll y Engañoso</a>
+        <a href="/tags/gravity" class="footer-tag-link">#Gravedad y Corredor</a>
+        <a href="/tags/casual" class="footer-tag-link">#Casual y Creativo</a>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <span>&copy; 2026 Gravity Games (spanish.gravitygamez.fun). Todos los derechos reservados.</span>
+    </div>
+  </footer>
+
+  <!-- Mobile Thumb-Zone Bottom Navigation -->
+  <nav class="mobile-bottom-nav" aria-label="Navegación rápida móvil">
+    <a href="index.html" class="mobile-tab-item">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <rect x="2" y="6" width="20" height="12" rx="2"></rect>
+        <circle cx="8" cy="12" r="2"></circle>
+        <path d="M15 9v6"></path>
+        <path d="M12 12h6"></path>
+      </svg>
+      <span>Juegos</span>
+    </a>
+    <a href="index.html?cat=trending" class="mobile-tab-item">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"></polygon>
+      </svg>
+      <span>Tendencias</span>
+    </a>
+    <a href="index.html?cat=favorites" class="mobile-tab-item">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path>
+      </svg>
+      <span>Guardados</span>
+    </a>
+    <a href="blog.html" class="mobile-tab-item">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"></path>
+        <path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"></path>
+      </svg>
+      <span>Guías</span>
+    </a>
+  </nav>
+
+  <!-- Scripts -->
+  <script src="games-data.js"></script>
+  <script src="blog-data.js"></script>
+  <script src="ads-config.js"></script>
+  <script src="app-core.js"></script>
+  <script src="previews.js"></script>
+  <script src="play.js"></script>
+</body>
+</html>
